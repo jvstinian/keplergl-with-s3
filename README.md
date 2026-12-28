@@ -33,6 +33,6 @@ To bring up the services in a local development environment using S3 with locals
 docker-compose up --build keplergl-web
 ```
 
-# Project Status: Abandonware
+# Project Status
 
-This project is now abandonware, and will no longer be developed or maintained. 
+This project is no longer maintained.  It was archived in 2026.
